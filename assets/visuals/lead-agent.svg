@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="460" fill="#0a0c10"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#eceef2">Lead in, score, pitch out</text>
+  <text x="40" y="82" font-size="16" fill="#8a909c">Every lead is scored against your ideal customer profile.</text>
+
+  <!-- Panel 1: find -->
+  <g transform="translate(40,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">1 · Find</text>
+    <rect x="20" y="58" width="160" height="120" rx="8" fill="#0a0c10" stroke="#2a303a"/>
+    <text x="32" y="84" font-size="15" fill="#eceef2">Job post · Bark</text>
+    <rect x="32" y="100" width="136" height="6" rx="3" fill="#2a303a"/>
+    <rect x="32" y="114" width="108" height="6" rx="3" fill="#2a303a"/>
+    <rect x="32" y="128" width="122" height="6" rx="3" fill="#2a303a"/>
+    <rect x="32" y="144" width="80" height="22" rx="6" fill="none" stroke="#8af5d0" stroke-opacity="0.6"/>
+    <text x="72" y="159" font-size="12" fill="#8af5d0" text-anchor="middle">new lead</text>
+    <text x="20" y="206" font-size="15" fill="#8a909c">Scraped live from the</text>
+    <text x="20" y="226" font-size="15" fill="#8a909c">job board</text>
+  </g>
+
+  <!-- arrow 1 -->
+  <path d="M250,235 H282" stroke="#8af5d0" stroke-width="2" fill="none"/>
+  <polygon points="282,228 294,235 282,242" fill="#8af5d0"/>
+
+  <!-- Panel 2: score -->
+  <g transform="translate(300,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">2 · Score</text>
+    <text x="20" y="120" font-size="46" font-weight="700" fill="#8af5d0">0.86</text>
+    <text x="20" y="146" font-size="15" fill="#8a909c">out of 1.0</text>
+    <rect x="20" y="168" width="160" height="10" rx="5" fill="#1b1f26"/>
+    <rect x="20" y="168" width="137.6" height="10" rx="5" fill="#8af5d0"/>
+    <line x1="148" y1="160" x2="148" y2="186" stroke="#4da3ff" stroke-width="2" stroke-dasharray="3 3"/>
+    <text x="148" y="156" font-size="13" fill="#4da3ff" text-anchor="middle">0.8</text>
+    <text x="20" y="214" font-size="15" fill="#8a909c">Matches your ideal</text>
+    <text x="20" y="234" font-size="15" fill="#8a909c">customer profile</text>
+  </g>
+
+  <!-- arrow 2 -->
+  <path d="M510,235 H542" stroke="#8af5d0" stroke-width="2" fill="none"/>
+  <polygon points="542,228 554,235 542,242" fill="#8af5d0"/>
+
+  <!-- Panel 3: pitch -->
+  <g transform="translate(560,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">3 · Pitch</text>
+    <text x="20" y="70" font-size="17" font-weight="700" fill="#8af5d0">Score ≥ 0.8</text>
+    <rect x="20" y="92" width="160" height="6" rx="3" fill="#5b6370"/>
+    <rect x="20" y="106" width="140" height="6" rx="3" fill="#5b6370"/>
+    <rect x="20" y="130" width="160" height="6" rx="3" fill="#5b6370"/>
+    <rect x="20" y="144" width="120" height="6" rx="3" fill="#5b6370"/>
+    <rect x="20" y="168" width="160" height="6" rx="3" fill="#5b6370"/>
+    <rect x="20" y="182" width="140" height="6" rx="3" fill="#5b6370"/>
+    <text x="20" y="214" font-size="15" fill="#8a909c">3-paragraph pitch</text>
+    <text x="20" y="234" font-size="15" fill="#8a909c">drafted automatically</text>
+  </g>
+
+  <text x="40" y="400" font-size="16" fill="#c7cbd3">Below 0.8: no pitch, the lead stays in the list for review.</text>
+  <text x="40" y="428" font-size="16" fill="#8a909c">Manual lead review time reduced by about 90%.</text>
+</svg>

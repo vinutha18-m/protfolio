@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="460" fill="#0a0c10"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#eceef2">Two models, benchmarked on mental-health screening</text>
+  <text x="40" y="82" font-size="16" fill="#8a909c">Higher is better. Each model is scored on its own benchmark dataset.</text>
+
+  <rect x="40" y="104" width="16" height="16" rx="3" fill="#8af5d0"/>
+  <text x="64" y="118" font-size="16" fill="#c7cbd3">Mistral · PHQ-9</text>
+  <rect x="250" y="104" width="16" height="16" rx="3" fill="#4da3ff"/>
+  <text x="274" y="118" font-size="16" fill="#c7cbd3">DeepSeek · DAIR-AI</text>
+
+  <!-- Accuracy -->
+  <text x="40" y="182" font-size="18" fill="#c7cbd3">Accuracy</text>
+  <rect x="220" y="160" width="441.6" height="26" rx="4" fill="#8af5d0"/>
+  <rect x="220" y="192" width="453.1" height="26" rx="4" fill="#4da3ff"/>
+  <text x="672" y="178" font-size="16" fill="#eceef2">92.0%</text>
+  <text x="683" y="210" font-size="16" fill="#eceef2">94.4%</text>
+
+  <!-- Precision -->
+  <text x="40" y="247" font-size="18" fill="#c7cbd3">Precision</text>
+  <rect x="220" y="225" width="480" height="26" rx="4" fill="#8af5d0"/>
+  <rect x="220" y="257" width="457" height="26" rx="4" fill="#4da3ff"/>
+  <text x="710" y="243" font-size="16" fill="#eceef2">100%</text>
+  <text x="687" y="275" font-size="16" fill="#eceef2">95.2%</text>
+
+  <!-- Recall -->
+  <text x="40" y="312" font-size="18" fill="#c7cbd3">Recall</text>
+  <rect x="220" y="290" width="441.6" height="26" rx="4" fill="#8af5d0"/>
+  <rect x="220" y="322" width="453.1" height="26" rx="4" fill="#4da3ff"/>
+  <text x="672" y="308" font-size="16" fill="#eceef2">92.0%</text>
+  <text x="683" y="340" font-size="16" fill="#eceef2">94.4%</text>
+
+  <!-- F1 -->
+  <text x="40" y="377" font-size="18" fill="#c7cbd3">F1 score</text>
+  <rect x="220" y="355" width="459.8" height="26" rx="4" fill="#8af5d0"/>
+  <rect x="220" y="387" width="453.1" height="26" rx="4" fill="#4da3ff"/>
+  <text x="690" y="373" font-size="16" font-weight="700" fill="#eceef2">95.8%</text>
+  <text x="683" y="405" font-size="16" fill="#eceef2">94.4%</text>
+
+  <text x="40" y="440" font-size="15" fill="#8a909c">Validity 100% for both models · Avg response: Mistral 0.87s, DeepSeek 9.20s</text>
+</svg>

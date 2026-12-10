@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="460" fill="#0a0c10"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#eceef2">Upload, ask, get an answer with its source</text>
+  <text x="40" y="82" font-size="16" fill="#8a909c">Works across PDF, DOCX, Markdown and image files.</text>
+
+  <!-- Panel 1: upload -->
+  <g transform="translate(40,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">1 · Upload</text>
+    <rect x="50" y="58" width="100" height="130" rx="6" fill="#0a0c10" stroke="#2a303a"/>
+    <rect x="62" y="76" width="76" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="88" width="64" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="100" width="76" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="112" width="56" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="124" width="76" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="136" width="70" height="5" rx="2" fill="#2a303a"/>
+    <rect x="62" y="148" width="50" height="5" rx="2" fill="#2a303a"/>
+    <text x="100" y="212" font-size="14" font-weight="700" fill="#8af5d0" text-anchor="middle">PDF DOCX MD IMG</text>
+    <text x="20" y="236" font-size="15" fill="#8a909c">Text extracted and split</text>
+  </g>
+
+  <!-- arrow 1 -->
+  <path d="M250,235 H282" stroke="#8af5d0" stroke-width="2" fill="none"/>
+  <polygon points="282,228 294,235 282,242" fill="#8af5d0"/>
+
+  <!-- Panel 2: ask -->
+  <g transform="translate(300,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">2 · Ask</text>
+    <rect x="20" y="58" width="160" height="80" rx="12" fill="#1b1f26"/>
+    <text x="34" y="88" font-size="16" fill="#eceef2">What does the</text>
+    <text x="34" y="112" font-size="16" fill="#eceef2">report conclude?</text>
+    <text x="20" y="214" font-size="15" fill="#8a909c">Finds the passage that</text>
+    <text x="20" y="234" font-size="15" fill="#8a909c">matches the question</text>
+  </g>
+
+  <!-- arrow 2 -->
+  <path d="M510,235 H542" stroke="#8af5d0" stroke-width="2" fill="none"/>
+  <polygon points="542,228 554,235 542,242" fill="#8af5d0"/>
+
+  <!-- Panel 3: answer -->
+  <g transform="translate(560,110)">
+    <rect width="200" height="250" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#eceef2">3 · Answer</text>
+    <rect x="20" y="58" width="160" height="110" rx="12" fill="#0f1a17" stroke="#8af5d0" stroke-opacity="0.4"/>
+    <rect x="34" y="84" width="130" height="5" rx="2" fill="#c7cbd3"/>
+    <rect x="34" y="98" width="140" height="5" rx="2" fill="#c7cbd3"/>
+    <rect x="34" y="112" width="120" height="5" rx="2" fill="#c7cbd3"/>
+    <rect x="34" y="126" width="135" height="5" rx="2" fill="#c7cbd3"/>
+    <text x="34" y="156" font-size="13" fill="#8af5d0">Source: p.3 · chunk 4</text>
+    <text x="20" y="214" font-size="15" fill="#8a909c">The answer cites where</text>
+    <text x="20" y="234" font-size="15" fill="#8a909c">it came from</text>
+  </g>
+
+  <text x="40" y="400" font-size="16" fill="#c7cbd3">Answers are grounded in your document, not general guesswork.</text>
+  <text x="40" y="428" font-size="16" fill="#8a909c">Built with a Java and Spring Boot backend, LLMs via OpenRouter.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="460" fill="#0a0c10"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#eceef2">One brief in. Five agents. One human gate.</text>
+  <text x="40" y="82" font-size="16" fill="#8a909c">How a campaign moves through the system</text>
+
+  <!-- 1 -->
+  <g transform="translate(40,110)">
+    <rect width="230" height="150" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">01</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Brief</text>
+    <text x="20" y="100" font-size="15" fill="#8a909c">You describe the goal</text>
+    <text x="20" y="122" font-size="15" fill="#8a909c">in plain English.</text>
+  </g>
+  <!-- 2 -->
+  <g transform="translate(285,110)">
+    <rect width="230" height="150" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">02</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Plan</text>
+    <text x="20" y="100" font-size="15" fill="#8a909c">An agent turns it into</text>
+    <text x="20" y="122" font-size="15" fill="#8a909c">a campaign plan.</text>
+  </g>
+  <!-- 3 -->
+  <g transform="translate(530,110)">
+    <rect width="230" height="150" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">03</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Segment</text>
+    <text x="20" y="100" font-size="15" fill="#8a909c">Splits the audience into</text>
+    <text x="20" y="122" font-size="15" fill="#8a909c">1000+ customer segments.</text>
+  </g>
+  <!-- 4 -->
+  <g transform="translate(40,280)">
+    <rect width="230" height="150" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">04</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Write</text>
+    <text x="20" y="100" font-size="15" fill="#8a909c">Drafts subject, body and</text>
+    <text x="20" y="122" font-size="15" fill="#8a909c">tone, with A/B variants.</text>
+  </g>
+  <!-- 5: human gate -->
+  <g transform="translate(285,280)">
+    <rect width="230" height="150" rx="14" fill="#10201b" stroke="#8af5d0" stroke-width="2"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">05</text>
+    <text x="210" y="36" font-size="13" font-weight="700" fill="#8af5d0" text-anchor="end">HUMAN GATE</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Approve</text>
+    <text x="20" y="100" font-size="15" fill="#c7cbd3">You review every email</text>
+    <text x="20" y="122" font-size="15" fill="#c7cbd3">before anything is sent.</text>
+  </g>
+  <!-- 6 -->
+  <g transform="translate(530,280)">
+    <rect width="230" height="150" rx="14" fill="#11151b" stroke="#2a303a"/>
+    <text x="20" y="36" font-size="15" font-weight="700" fill="#8af5d0">06</text>
+    <text x="20" y="70" font-size="24" font-weight="700" fill="#eceef2">Send</text>
+    <text x="20" y="100" font-size="15" fill="#8a909c">Reads open and click rates,</text>
+    <text x="20" y="122" font-size="15" fill="#8a909c">relaunches the winner (max 3).</text>
+  </g>
+
+  <text x="40" y="452" font-size="15" fill="#8a909c">Read left to right, top to bottom.</text>
+</svg>
